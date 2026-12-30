@@ -1,0 +1,245 @@
+{
+  "missionId": "erdos-rsi-1029-v28-p30-1798646882956",
+  "problem": 1029,
+  "lastIter": 4,
+  "finalVerdict": "UNVERIFIED",
+  "terminationReason": "max_iters_reached",
+  "siblingHandoffs": {
+    "thread_A_partial_lean4": "[Iter 3 thread_A_partial_lean4]: The release is frozen and the audit is complete, so no further work is planned on this branch. Public files are Ramsey.lean, Ramsey/*.lean, audit/, lakefile.toml, lake-manifest.json, lean-toolchain, RELEASE_MANIFEST.json, AUDIT_BRIDGE.md and submission.md. Leave out .lake/, .fallback/ and the HANDOFF file when publishing. Do not run lake update or lake exe cache get in this directory: .lake/packages is a symlink to the shared cache. audit/FullAudit.lean is a reusable whole-pa",
+    "thread_B_full_settlement": "",
+    "thread_lateral_breakthrough": "",
+    "helper_C_strip_compressor": "",
+    "helper_D_cold_audit_janitor": "",
+    "thread_E_global_transforms": "",
+    "thread_F_group_generalization": ""
+  },
+  "metrics": [
+    {
+      "tag": "iter1/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 54452,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 4673,
+        "uncachedInputTokens": 4673,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 2546,
+        "reasoningTokens": 0,
+        "totalTokens": 7219
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter1/advisor-thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 54732,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 2129,
+        "uncachedInputTokens": 2129,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 2627,
+        "reasoningTokens": 0,
+        "totalTokens": 4756
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter1/thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "resumedSession": false,
+      "turns": 20,
+      "durationMs": 736630,
+      "toolCallsTotal": 19,
+      "toolCallsByName": {
+        "agent_native_and_mcp_turns": 19
+      },
+      "usage": {
+        "inputTokens": 697468,
+        "uncachedInputTokens": 24,
+        "cachedInputTokens": 616156,
+        "cacheCreationTokens": 81288,
+        "outputTokens": 41331,
+        "reasoningTokens": 6769,
+        "totalTokens": 738799
+      },
+      "cacheHitRatio": 0.8834
+    },
+    {
+      "tag": "iter2/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 40069,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 4760,
+        "uncachedInputTokens": 4760,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1899,
+        "reasoningTokens": 0,
+        "totalTokens": 6659
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter2/advisor-thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 48695,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 2059,
+        "uncachedInputTokens": 2059,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 2293,
+        "reasoningTokens": 0,
+        "totalTokens": 4352
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter2/thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "resumedSession": true,
+      "turns": 9,
+      "durationMs": 475233,
+      "toolCallsTotal": 8,
+      "toolCallsByName": {
+        "agent_native_and_mcp_turns": 8
+      },
+      "usage": {
+        "inputTokens": 825961,
+        "uncachedInputTokens": 16,
+        "cachedInputTokens": 788560,
+        "cacheCreationTokens": 37385,
+        "outputTokens": 25313,
+        "reasoningTokens": 4698,
+        "totalTokens": 851274
+      },
+      "cacheHitRatio": 0.9547
+    },
+    {
+      "tag": "iter3/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 36411,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 4806,
+        "uncachedInputTokens": 4806,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1717,
+        "reasoningTokens": 0,
+        "totalTokens": 6523
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter3/advisor-thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 40076,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 1942,
+        "uncachedInputTokens": 1942,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1863,
+        "reasoningTokens": 0,
+        "totalTokens": 3805
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter3/thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "resumedSession": true,
+      "turns": 5,
+      "durationMs": 185285,
+      "toolCallsTotal": 4,
+      "toolCallsByName": {
+        "agent_native_and_mcp_turns": 4
+      },
+      "usage": {
+        "inputTokens": 711846,
+        "uncachedInputTokens": 12,
+        "cachedInputTokens": 685932,
+        "cacheCreationTokens": 25902,
+        "outputTokens": 12675,
+        "reasoningTokens": 2090,
+        "totalTokens": 724521
+      },
+      "cacheHitRatio": 0.9636
+    },
+    {
+      "tag": "iter4/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 35750,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 5422,
+        "uncachedInputTokens": 5422,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1692,
+        "reasoningTokens": 0,
+        "totalTokens": 7114
+      },
+      "cacheHitRatio": 0
+    }
+  ],
+  "metaRsiState": {
+    "metaEvolveElapsedMs": 0,
+    "initialBudgetMs": 1800000,
+    "patchesUsed": 0,
+    "lastPatchIter": 0,
+    "leanCyclesSincePatch": 3,
+    "lastReferencedLeanDecls": 98,
+    "pendingRegressionEval": null
+  },
+  "runtimeMaxThreads": 1,
+  "runtimeL3CardLimit": 7
+}

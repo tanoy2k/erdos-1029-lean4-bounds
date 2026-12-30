@@ -1,0 +1,91 @@
+{
+  "engineVersion": "lean-verifier-v2",
+  "provider": "hybrid(openai-codex+claude-code+claude-code)",
+  "modelsUsed": [
+    "gpt-6.3-astra",
+    "claude-opus-5-6",
+    "claude-fable-5-2"
+  ],
+  "problem": 1029,
+  "missionId": "erdos-rsi-1029-v28-p30-1798646882956",
+  "startedAt": "2026-12-30T16:08:02.955Z",
+  "updatedAt": "2026-12-30T16:40:44.783Z",
+  "elapsedMin": 32.7,
+  "remainingMin": 0,
+  "durationBudgetMin": 30,
+  "currentIter": 4,
+  "currentPhase": "final-referee-complete",
+  "verdictSoFar": "PARTIAL",
+  "currentHypothesis": "The reported Lean package formalizes Spencer's classical lower bound for every c < sqrt(2)/e, including 13/25. This is a substantial partial formalization, not divergence or a new quantitative record.",
+  "turnsCompleted": 54,
+  "toolCallsCompleted": 43,
+  "usageSoFar": {
+    "inputTokens": 2488406,
+    "uncachedInputTokens": 25855,
+    "cachedInputTokens": 2270664,
+    "cacheCreationTokens": 191887,
+    "outputTokens": 103353,
+    "reasoningTokens": 14679,
+    "totalTokens": 2591759
+  },
+  "cacheHitRatio": 0.9125,
+  "evaStats": {
+    "appends": 47,
+    "confirmed": 41,
+    "disputed": 6,
+    "retired": 0,
+    "decisions": 7,
+    "focusSwitches": 4,
+    "suspensions": 0,
+    "resumes": 0
+  },
+  "resilience": {
+    "apiRetries": 0,
+    "rateLimitPauses": 0,
+    "networkRetries": 0,
+    "totalBackoffMs": 0,
+    "iterationSuspensions": 0,
+    "autoResumedOutages": 0,
+    "commonsCardsPublished": 19,
+    "lastError": null
+  },
+  "siblingHandoffs": {
+    "thread_A_partial_lean4": "[Iter 3 thread_A_partial_lean4]: The release is frozen and the audit is complete, so no further work is planned on this branch. Public files are Ramsey.lean, Ramsey/*.lean, audit/, lakefile.toml, lake-manifest.json, lean-toolchain, RELEASE_MANIFEST.json, AUDIT_BRIDGE.md and submission.md. Leave out .lake/, .fallback/ and the HANDOFF file when publishing. Do not run lake update or lake exe cache get in this directory: .lake/packages is a symlink to the shared cache. audit/FullAudit.lean is a reusable whole-pa",
+    "thread_B_full_settlement": "",
+    "thread_lateral_breakthrough": "",
+    "helper_C_strip_compressor": "",
+    "helper_D_cold_audit_janitor": "",
+    "thread_E_global_transforms": "",
+    "thread_F_group_generalization": ""
+  },
+  "workingHighlights": [
+    "[ramsey_release_inventory_03] Inventory the exact counting, alteration, local-lemma, monotonicity, symmetry, small-value, binomial and asymptotic statements. Distinguish existing binomial-coefficient bounds from genuinely proved binomial-sum inequalities.",
+    "[ramsey_release_final_04] Terminate the sprint with the iteration-3 frozen PARTIAL package. Preserve its mathematical sources, release manifest, audit documentation and recoverable predecessors.",
+    "[ramsey_metric_reconciliation_04] The strongest reported asymptotic theorem covers every c < sqrt(2)/e. Its rational specialization is 13/25 = 0.52, superseding the earlier 0.367 specialization as the strongest reported package result.",
+    "[ramsey_verification_provenance_04] Record the cold build, declaration audit and source hashes as worker-reported verification evidence. Do not represent them as independently rerun by the coordinator.",
+    "[ramsey_abstraction_gate_04] Retain the generic finite local-avoidance theorem as the reusable abstraction produced by this sprint, independently of its Ramsey specialization.",
+    "[ramsey_scope_control_04] Claim only theorem statements supported by the frozen release inventory. In particular, do not infer separately formalized binomial-sum inequalities from binomial-coefficient bounds.",
+    "[ramsey_divergence_terminal_04] Erdős #1029 remains open. Do not trigger a full-settlement referee or submit a prize claim."
+  ],
+  "researchHighlights": [
+    "[bus_seed_problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_1] [lean4_tool | ref=eva://commons/card/problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_1 | src=problem-893-v28-p30#893 -> attempts/problem-893-v28-p30/submission.md] Arithmetic.lean (proved): M(a+b)=2^b·M(a)+M(b); M(2k)=M(k)(2^k+",
+    "[bus_seed_problem-893-v28-p30_w_i2_thread_A_partial_lean4_ok_1] [lean4_tool | ref=eva://commons/card/problem-893-v28-p30_w_i2_thread_A_partial_lean4_ok_1 | src=problem-893-v28-p30#893 -> attempts/problem-893-v28-p30/submission.md] New module Mersenne/Amplify.lean (Lean-checked): `exists_step_a",
+    "[bus_seed_problem-893-v28-p30_human_directive_82f5344886] [lean4_tool | ref=eva://commons/card/problem-893-v28-p30_human_directive_82f5344886 | src=problem-893-v28-p30#893 -> attempts/problem-893-v28-p30/RELEASE_MANIFEST.json] DIRECTIVE: CONSERVATIVE 30-MINUTE STANDALONE LEAN 4 PARTIAL S",
+    "[bus_seed_problem-893-v28-p30_formal_lean_statement] [lean4_tool | ref=eva://commons/card/problem-893-v28-p30_formal_lean_statement | src=problem-893-v28-p30#893 -> attempts/problem-893-v28-p30/submission.md] FormalConjectures/893.lean (at formal-conjecture.lean): /- Copyright 2025 ",
+    "[live_literature_radar] LIVE RADAR (saved in live-intel.json): SOTA_PREFLIGHT=OPEN (arxivHits=0); erdosproblemaday_subs=5; Zenodo=none; FormalConjectures_PRs=[PR#1081 closed] Erdős Problem 1029 | [PR#5330 closed] feat(ErdosProblems): Define Ramsey defint"
+  ],
+  "deadEndsAvoided": [
+    "[w_i1_thread_A_partial_lean4_fail_0] Erdos 1029 remains open: divergence needs every constant to be eventually exceeded, and these arguments only reach constants below 1/e.",
+    "[w_i1_thread_A_partial_lean4_fail_1] No published bound is beaten, so the thread's goal of improving on the best published bounds is not met. The results are classical, and 1/e is weaker than Spencer's sqrt(2)/e, which is not formalised ",
+    "[w_i2_thread_A_partial_lean4_fail_0] Erdos 1029 remains open. Divergence was not attempted and does not follow from these results.",
+    "[w_i2_thread_A_partial_lean4_fail_1] No published bound is beaten: sqrt(2)/e equals Spencer's 1975 constant, so the contribution is the formalisation.",
+    "[w_i3_thread_A_partial_lean4_fail_0] Erdos 1029 remains open: no divergence statement is verified. The strongest result covers every c < sqrt(2)/e, not the endpoint. It matches Spencer's 1975 constant and does not improve it.",
+    "[w_i3_thread_A_partial_lean4_fail_1] The first run of the full enumeration script exited 1 because of a wrong environment API call. I fixed that audit script and the rerun exited 0; no release source was involved."
+  ],
+  "recentCompute": [
+    "[comp_i1_thread_A_partial_lean4] [thread_A_partial_lean4] status=PARTIAL_PROGRESS, claim=PARTIAL, pyOk=true, leanOk=true, nums={\"primary_lean_bound\":\"0.367\",\"primary_lean_bound_meaning\":\"decimal below 1/e; the Lean theorem eventually_lt_ratio covers eve",
+    "[comp_i2_thread_A_partial_lean4] [thread_A_partial_lean4] status=PARTIAL_PROGRESS, claim=PARTIAL, pyOk=true, leanOk=true, nums={\"primary_lean_bound\":\"13/25\",\"primary_lean_bound_meaning\":\"R(k)/(k*2^(k/2)) > 13/25 for all sufficiently large k; kernel-chec",
+    "[comp_i3_thread_A_partial_lean4] [thread_A_partial_lean4] status=PARTIAL_PROGRESS, claim=PARTIAL, pyOk=true, leanOk=true, nums={\"primary_lean_bound\":\"13/25\",\"primary_lean_bound_meaning\":\"a rational instance, checked in audit/AxiomAudit.lean, of the exac"
+  ],
+  "resumeCommand": "node src/eva-rsi-orchestrator.mjs 1029 --tag=v28-p30 --provider=hybrid(openai-codex+claude-code+claude-code) --resume --duration-min=120"
+}

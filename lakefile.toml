@@ -1,0 +1,12 @@
+name = "Ramsey"
+version = "0.1.0"
+defaultTargets = ["Ramsey"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Ramsey"
+moreLeanArgs = ["-M", "3072"]

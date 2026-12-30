@@ -1,0 +1,252 @@
+{
+  "instantiatedAt": "2026-12-30T16:08:03.523Z",
+  "busResourceUri": "eva://commons/problem/1029",
+  "journalFile": "/Users/fitaliano/Documents/Playground/lean-erdos/data/eva-journals/erdos-rsi-1029-v28-p30-1798646882956.journal",
+  "cardsInstantiated": 10,
+  "cards": [
+    {
+      "id": "toolkit_lean4_bh_signed",
+      "problem": null,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge",
+        "Bh-sets",
+        "Sidon-B2",
+        "reciprocal-tangent"
+      ],
+      "summary": "import InternalOracle.SharedToolkit (~250ms, 0 sorry): provides NtupleCondition, signedSum_injOn for ANY (p,n) split of multiset B_{p+n} (B_2 Sidon, B_3, odd B_{2k+1}), int_interval_card_packing, and signed_harmonic_packing.",
+      "artifactPath": "lean-oracle/InternalOracle/SharedToolkit.lean",
+      "source": "distilled-core",
+      "updatedAt": "2026-12-30T16:07:01.930Z",
+      "domain": "math",
+      "targetId": null,
+      "busUri": "eva://commons/card/toolkit_lean4_bh_signed",
+      "ref": {
+        "busUri": "eva://commons/card/toolkit_lean4_bh_signed",
+        "domain": "math",
+        "source": "distilled-core",
+        "problem": null,
+        "targetId": null,
+        "artifactPath": "lean-oracle/InternalOracle/SharedToolkit.lean"
+      }
+    },
+    {
+      "id": "toolkit_python_stdlib",
+      "problem": null,
+      "kind": "lean4_tool",
+      "tags": [
+        "Bh-sets",
+        "Hall-matching",
+        "hypercube-C4",
+        "reciprocal-tangent"
+      ],
+      "summary": "src/eva_stdlib.py provides exact Fraction single-support envelope certifier (F-A-D)^2<=4P(-D), multiset B_h verifier, Q_n C_4-free & odd-square checker, and Hopcroft-Karp + minimal Hall witness extractor.",
+      "artifactPath": "src/eva_stdlib.py",
+      "source": "distilled-core",
+      "updatedAt": "2026-12-30T16:07:01.930Z",
+      "domain": "math",
+      "targetId": null,
+      "busUri": "eva://commons/card/toolkit_python_stdlib",
+      "ref": {
+        "busUri": "eva://commons/card/toolkit_python_stdlib",
+        "domain": "math",
+        "source": "distilled-core",
+        "problem": null,
+        "targetId": null,
+        "artifactPath": "src/eva_stdlib.py"
+      }
+    },
+    {
+      "id": "judge_audit_bridge_5ufbkv_snbhaw",
+      "problem": null,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge",
+        "discrete-geometry",
+        "SAT-combinatorics",
+        "general-math"
+      ],
+      "summary": "EXTERNAL-REFEREE GATE (5ufbkv & snbhaw): For VERIFIED settlement, prefer 100% self-contained finite C++/SAT witnesses + 0-sorry Lean 4 (lake build) with ZERO external unformalized theorems, plus 1-to-1 AUDIT_BRIDGE.md table.",
+      "artifactPath": "release/erdos-41-partial-bounds/AUDIT_BRIDGE.md",
+      "source": "strict-judge-v22",
+      "updatedAt": "2026-12-30T16:07:01.930Z",
+      "domain": "math",
+      "targetId": null,
+      "busUri": "eva://commons/card/judge_audit_bridge_5ufbkv_snbhaw",
+      "ref": {
+        "busUri": "eva://commons/card/judge_audit_bridge_5ufbkv_snbhaw",
+        "domain": "math",
+        "source": "strict-judge-v22",
+        "problem": null,
+        "targetId": null,
+        "artifactPath": "release/erdos-41-partial-bounds/AUDIT_BRIDGE.md"
+      }
+    },
+    {
+      "id": "p1191_dotted_formal_conjectures_lean",
+      "problem": 1191,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge",
+        "Sidon-B2",
+        "Fourier-L2"
+      ],
+      "summary": "Lean 4 oracle supports FormalConjectures dotted theorem names (e.g. erdos_1191.variants.liminf_le, 46 theorems verified cold). Pair-statistics window mixtures stall at 2/sqrt(ln 2).",
+      "artifactPath": "attempts/problem-1191-v2-coupled/certificate.lean",
+      "source": "v2-coupled-distilled",
+      "updatedAt": "2026-12-30T16:07:01.930Z",
+      "domain": "math",
+      "targetId": "1191",
+      "busUri": "eva://commons/card/p1191_dotted_formal_conjectures_lean",
+      "ref": {
+        "busUri": "eva://commons/card/p1191_dotted_formal_conjectures_lean",
+        "domain": "math",
+        "source": "v2-coupled-distilled",
+        "problem": 1191,
+        "targetId": "1191",
+        "artifactPath": "attempts/problem-1191-v2-coupled/certificate.lean"
+      }
+    },
+    {
+      "id": "p711_finite_hall_lean_certificates",
+      "problem": 711,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge",
+        "Hall-matching",
+        "SAT-combinatorics",
+        "CRT-number-theory"
+      ],
+      "summary": "Finite witness pattern in Lean 4 (0 sorry, 0 native_decide): certify exact extremal values via constructive assignment + Hall violator set S verified by decide (14 exact f(n,m) values & van Doorn Lemma 2).",
+      "artifactPath": "attempts/problem-711-v2-coupled/a5_gap_instances.lean",
+      "source": "v2-coupled-distilled",
+      "updatedAt": "2026-12-30T16:07:01.930Z",
+      "domain": "math",
+      "targetId": "711",
+      "busUri": "eva://commons/card/p711_finite_hall_lean_certificates",
+      "ref": {
+        "busUri": "eva://commons/card/p711_finite_hall_lean_certificates",
+        "domain": "math",
+        "source": "v2-coupled-distilled",
+        "problem": 711,
+        "targetId": "711",
+        "artifactPath": "attempts/problem-711-v2-coupled/a5_gap_instances.lean"
+      }
+    },
+    {
+      "id": "problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_0",
+      "problem": 893,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge"
+      ],
+      "summary": "Built a four-module Lean 4 package plus root file in lean/ (lean/Mersenne.lean, which imports Mersenne/Arithmetic.lean, Divisors.lean, Growth.lean and Statement.lean). After deleting the local .lake/build, a cold build succeeded: 'Build completed suc",
+      "artifactPath": "attempts/problem-893-v28-p30/lean/Mersenne.lean",
+      "source": "problem-893-v28-p30",
+      "updatedAt": "2026-12-30T16:07:01.928Z",
+      "domain": "math",
+      "targetId": "893",
+      "busUri": "eva://commons/card/problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_0",
+      "ref": {
+        "busUri": "eva://commons/card/problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_0",
+        "domain": "math",
+        "source": "problem-893-v28-p30",
+        "problem": 893,
+        "targetId": "893",
+        "artifactPath": "attempts/problem-893-v28-p30/lean/Mersenne.lean"
+      }
+    },
+    {
+      "id": "problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_1",
+      "problem": 893,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge"
+      ],
+      "summary": "Arithmetic.lean (proved): M(a+b)=2^b·M(a)+M(b); M(2k)=M(k)(2^k+1); a∣b ⇒ M(a)∣M(b); gcd(M a, M b)=M(gcd a b), taken from Mathlib's Nat.pow_sub_one_gcd_pow_sub_one; gcd(2^k−1, 2^k+1)=1 for k≥1; M is strictly increasing.",
+      "artifactPath": "attempts/problem-893-v28-p30/submission.md",
+      "source": "problem-893-v28-p30",
+      "updatedAt": "2026-12-30T16:07:01.928Z",
+      "domain": "math",
+      "targetId": "893",
+      "busUri": "eva://commons/card/problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_1",
+      "ref": {
+        "busUri": "eva://commons/card/problem-893-v28-p30_w_i1_thread_A_partial_lean4_ok_1",
+        "domain": "math",
+        "source": "problem-893-v28-p30",
+        "problem": 893,
+        "targetId": "893",
+        "artifactPath": "attempts/problem-893-v28-p30/submission.md"
+      }
+    },
+    {
+      "id": "problem-893-v28-p30_w_i2_thread_A_partial_lean4_ok_1",
+      "problem": 893,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge"
+      ],
+      "summary": "New module Mersenne/Amplify.lean (Lean-checked): `exists_step_amplify`. For any a, b : ℕ → ℕ with C ≥ 1, a ≤ b pointwise, 2C·a(i) ≤ a(i+1) and b(0) < 2^J·a(0), it gives ∃ i < J, C·b(i) < b(i+1). Proved by induction on J over shifted sequences. `exist",
+      "artifactPath": "attempts/problem-893-v28-p30/submission.md",
+      "source": "problem-893-v28-p30",
+      "updatedAt": "2026-12-30T16:07:01.928Z",
+      "domain": "math",
+      "targetId": "893",
+      "busUri": "eva://commons/card/problem-893-v28-p30_w_i2_thread_A_partial_lean4_ok_1",
+      "ref": {
+        "busUri": "eva://commons/card/problem-893-v28-p30_w_i2_thread_A_partial_lean4_ok_1",
+        "domain": "math",
+        "source": "problem-893-v28-p30",
+        "problem": 893,
+        "targetId": "893",
+        "artifactPath": "attempts/problem-893-v28-p30/submission.md"
+      }
+    },
+    {
+      "id": "problem-893-v28-p30_human_directive_82f5344886",
+      "problem": 893,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge"
+      ],
+      "summary": "DIRECTIVE: CONSERVATIVE 30-MINUTE STANDALONE LEAN 4 PARTIAL SPRINT ON ERDŐS #893 (SUM OF DIVISORS OF MERSENNE NUMBERS tau(2^k-1), padSubs=3, ghHits=0): Focus 100% on shipping a clean, deep, non-trivial, self-contained Lean 4 PARTIAL package (0 sorry,",
+      "artifactPath": "attempts/problem-893-v28-p30/RELEASE_MANIFEST.json",
+      "source": "problem-893-v28-p30",
+      "updatedAt": "2026-12-30T16:07:01.928Z",
+      "domain": "math",
+      "targetId": "893",
+      "busUri": "eva://commons/card/problem-893-v28-p30_human_directive_82f5344886",
+      "ref": {
+        "busUri": "eva://commons/card/problem-893-v28-p30_human_directive_82f5344886",
+        "domain": "math",
+        "source": "problem-893-v28-p30",
+        "problem": 893,
+        "targetId": "893",
+        "artifactPath": "attempts/problem-893-v28-p30/RELEASE_MANIFEST.json"
+      }
+    },
+    {
+      "id": "problem-893-v28-p30_formal_lean_statement",
+      "problem": 893,
+      "kind": "lean4_tool",
+      "tags": [
+        "Lean4-bridge"
+      ],
+      "summary": "FormalConjectures/893.lean (at formal-conjecture.lean): /- Copyright 2025 The Formal Conjectures Authors. Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain ",
+      "artifactPath": "attempts/problem-893-v28-p30/submission.md",
+      "source": "problem-893-v28-p30",
+      "updatedAt": "2026-12-30T16:07:01.927Z",
+      "domain": "math",
+      "targetId": "893",
+      "busUri": "eva://commons/card/problem-893-v28-p30_formal_lean_statement",
+      "ref": {
+        "busUri": "eva://commons/card/problem-893-v28-p30_formal_lean_statement",
+        "domain": "math",
+        "source": "problem-893-v28-p30",
+        "problem": 893,
+        "targetId": "893",
+        "artifactPath": "attempts/problem-893-v28-p30/submission.md"
+      }
+    }
+  ]
+}

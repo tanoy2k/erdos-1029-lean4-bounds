@@ -1,0 +1,1263 @@
+{
+ "title": "Diagonal Ramsey numbers in Lean 4",
+ "problem": 1029,
+ "status": "PARTIAL",
+ "claims_full_settlement": false,
+ "strongest_asymptotic_statement": {
+  "name": "Ramsey.eventually_lt_ratio_spencer",
+  "statement": "∀ {c : ℝ}, c < √2 / Real.exp 1 → ∀ᶠ (k : ℕ) in Filter.atTop, c < Ramsey.ratio k",
+  "where": "Ramsey.ratio k = (SimpleGraph.diagonalRamsey k : Real) / ((k : Real) * (2 : Real) ^ ((k : Real) / 2))"
+ },
+ "lean_files": [
+  "Ramsey.lean",
+  "Ramsey/Basic.lean",
+  "Ramsey/Counting.lean",
+  "Ramsey/Small.lean",
+  "Ramsey/Asymptotic.lean",
+  "Ramsey/LocalLemma.lean"
+ ],
+ "python_verifiers": [],
+ "modules": [
+  "Ramsey",
+  "Ramsey.Basic",
+  "Ramsey.Counting",
+  "Ramsey.Small",
+  "Ramsey.Asymptotic",
+  "Ramsey.LocalLemma"
+ ],
+ "config_files": [
+  "lakefile.toml",
+  "lake-manifest.json",
+  "lean-toolchain"
+ ],
+ "audit_files": [
+  "audit/AxiomAudit.lean",
+  "audit/FullAudit.lean",
+  "audit/UpstreamCheck.lean",
+  "audit/cold-build.log",
+  "audit/cold-build.exit",
+  "audit/AxiomAudit.log",
+  "audit/AxiomAudit.exit",
+  "audit/FullAudit.log",
+  "audit/FullAudit.exit",
+  "audit/UpstreamCheck.log",
+  "audit/UpstreamCheck.exit"
+ ],
+ "documents": [
+  "AUDIT_BRIDGE.md",
+  "submission.md"
+ ],
+ "pinned": {
+  "lean": "leanprover/lean4:v4.37.1 (6be762c4573d467cf3159beda61a8e74cc269a36)",
+  "lake": "5.0.0-src+6be762c",
+  "packages": [
+   {
+    "name": "mathlib",
+    "url": "https://github.com/leanprover-community/mathlib4",
+    "rev": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
+   },
+   {
+    "name": "plausible",
+    "url": "https://github.com/leanprover-community/plausible",
+    "rev": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9"
+   },
+   {
+    "name": "LeanSearchClient",
+    "url": "https://github.com/leanprover-community/LeanSearchClient",
+    "rev": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c"
+   },
+   {
+    "name": "importGraph",
+    "url": "https://github.com/leanprover-community/import-graph",
+    "rev": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4"
+   },
+   {
+    "name": "proofwidgets",
+    "url": "https://github.com/leanprover-community/ProofWidgets4",
+    "rev": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+   },
+   {
+    "name": "aesop",
+    "url": "https://github.com/leanprover-community/aesop",
+    "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2"
+   },
+   {
+    "name": "Qq",
+    "url": "https://github.com/leanprover-community/quote4",
+    "rev": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e"
+   },
+   {
+    "name": "batteries",
+    "url": "https://github.com/leanprover-community/batteries",
+    "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1"
+   },
+   {
+    "name": "Cli",
+    "url": "https://github.com/leanprover/lean4-cli",
+    "rev": "34f029c3662d55f9d83b8231c636030769aaa555"
+   }
+  ],
+  "formal_conjectures_commit": "384a0d0e79b08027ae992a3feda8fa75c794806a"
+ },
+ "dependency_checkouts": "all nine HEADs equal the pinned revisions; no tracked file modified (batteries contains one untracked .DS_Store)",
+ "clean_build": {
+  "commands": [
+   "rm -rf .lake/build",
+   "lake build Ramsey"
+  ],
+  "exit_status": 0,
+  "log": "audit/cold-build.log"
+ },
+ "audits": [
+  {
+   "command": "lake env lean -M 3072 audit/FullAudit.lean",
+   "exit_status": 0,
+   "log": "audit/FullAudit.log"
+  },
+  {
+   "command": "lake env lean -M 3072 audit/AxiomAudit.lean",
+   "exit_status": 0,
+   "log": "audit/AxiomAudit.log"
+  },
+  {
+   "command": "lake env lean -M 3072 audit/UpstreamCheck.lean",
+   "exit_status": 0,
+   "log": "audit/UpstreamCheck.log"
+  }
+ ],
+ "log_note": "Absolute local paths in the logs were replaced by <ROOT>, <PACKAGES> and <HOME>; nothing else was changed.",
+ "axiom_audit": {
+  "source_declarations": 94,
+  "generated_declarations": 94,
+  "total_constants": 188,
+  "allowed": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "aggregate": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "violations": 0
+ },
+ "source_scan": {
+  "scope": "Ramsey.lean, Ramsey/*.lean, lakefile.toml",
+  "tokens": [
+   "sorry",
+   "admit",
+   "native_decide",
+   "axiom",
+   "axioms",
+   "unsafe",
+   "implemented_by",
+   "extern",
+   "sorryAx",
+   "run_tac",
+   "elab",
+   "macro",
+   "syntax",
+   "ofReduceBool",
+   "trustCompiler",
+   "TODO",
+   "FIXME",
+   "absolute paths"
+  ],
+  "matches": 0
+ },
+ "headline_theorems": [
+  "Ramsey.classicalRamsey_eq_sInf",
+  "Ramsey.classicalRamsey_le_iff",
+  "Ramsey.lt_classicalRamsey_iff",
+  "Ramsey.classicalRamsey_mono",
+  "Ramsey.diagonalRamsey_mono",
+  "Ramsey.classicalRamsey_comm",
+  "Ramsey.classicalRamsey_succ_succ_le",
+  "Ramsey.classicalRamsey_le_choose",
+  "Ramsey.diagonalRamsey_succ_le_centralBinom",
+  "Ramsey.diagonalRamsey_succ_le_sum_sq",
+  "Ramsey.diagonalRamsey_succ_le_four_pow",
+  "Ramsey.exists_card_bad_le",
+  "Ramsey.sub_lt_diagonalRamsey",
+  "Ramsey.lt_diagonalRamsey_of_two_mul_choose_lt",
+  "Ramsey.sub_div_lt_diagonalRamsey",
+  "Ramsey.diagonalRamsey_three",
+  "Ramsey.classicalRamsey_three_four",
+  "Ramsey.diagonalRamsey_four",
+  "Ramsey.first_moment_lt_diagonalRamsey",
+  "Ramsey.alteration_lt_diagonalRamsey",
+  "Ramsey.ratio_gt_first_moment",
+  "Ramsey.ratio_gt_alteration",
+  "Ramsey.eventually_lt_ratio",
+  "Ramsey.erdos_1029_iff",
+  "Ramsey.mul_card_avoid_le_union",
+  "Ramsey.card_avoid_inter_le",
+  "Ramsey.avoid_nonempty",
+  "Ramsey.avoid_nonempty_of_four_mul_le",
+  "Ramsey.card_superset_mul_le",
+  "Ramsey.card_disjoint_mul_le",
+  "Ramsey.card_avoid_inter_monoEvent_mul_le",
+  "Ramsey.card_edgeNeighbours_le",
+  "Ramsey.lt_diagonalRamsey_of_local",
+  "Ramsey.local_lt_diagonalRamsey",
+  "Ramsey.eventually_lt_ratio_spencer"
+ ],
+ "declarations": [
+  {
+   "name": "Ramsey.Arrows",
+   "module": "Ramsey.Basic",
+   "kind": "def",
+   "signature": "ℕ → ℕ → ℕ → Prop",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.Arrows.anti",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {n s t s' t' : ℕ}, Ramsey.Arrows n s t → s' ≤ s → t' ≤ t → Ramsey.Arrows n s' t'",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.Arrows.exists_subset",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {n s t : ℕ}, Ramsey.Arrows n s t → ∀ {α : Type u_1} (G : SimpleGraph α) (V : Finset α), n ≤ V.card → (∃ S ⊆ V, G.IsNClique s S) ∨ ∃ S ⊆ V, Gᶜ.IsNClique t S",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.Arrows.mono",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {n m s t : ℕ}, Ramsey.Arrows n s t → n ≤ m → Ramsey.Arrows m s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.Arrows.step",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {a b s t : ℕ}, Ramsey.Arrows a s (t + 1) → Ramsey.Arrows b (s + 1) t → 0 < a + b → Ramsey.Arrows (a + b) (s + 1) (t + 1)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.Arrows.symm",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {n s t : ℕ}, Ramsey.Arrows n s t → Ramsey.Arrows n t s",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.Bad",
+   "module": "Ramsey.Counting",
+   "kind": "def",
+   "signature": "{α : Type u_1} → [DecidableEq α] → Finset (Sym2 α) → Finset α × Bool → Prop",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.alteration_lt_diagonalRamsey",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {k : ℕ}, 1 ≤ k → ↑k * 2 ^ (↑k / 2) / Real.exp 1 - 2 ^ (↑k / 2) * (2 / √(2 * Real.pi * ↑k)) < ↑(SimpleGraph.diagonalRamsey k)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.arrows_choose",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (s t : ℕ), Ramsey.Arrows ((s + t).choose s) (s + 1) (t + 1)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.arrows_classicalRamsey",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (s t : ℕ), Ramsey.Arrows (SimpleGraph.classicalRamsey s t) s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.arrows_nine",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "Ramsey.Arrows 9 3 4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.arrows_one_left",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (t : ℕ), Ramsey.Arrows 1 1 t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.arrows_six",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "Ramsey.Arrows 6 3 3",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.arrows_two",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "∀ (t : ℕ), Ramsey.Arrows (t + 1) 2 (t + 1)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.avoid",
+   "module": "Ramsey.LocalLemma",
+   "kind": "def",
+   "signature": "{ι : Type u_1} → {Ω : Type u_2} → [DecidableEq Ω] → Finset Ω → (ι → Finset Ω) → Finset ι → Finset Ω",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.avoid_anti",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ι : Type u_1} {Ω : Type u_2} [inst : DecidableEq Ω] (U : Finset Ω) (E : ι → Finset Ω) {S T : Finset ι}, S ⊆ T → Ramsey.avoid U E T ⊆ Ramsey.avoid U E S",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.avoid_nonempty",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ι : Type u_1} {Ω : Type u_2} [DecidableEq ι] [inst : DecidableEq Ω] (U : Finset Ω), U.Nonempty → ∀ (E : ι → Finset Ω) (I : Finset ι) (Γ : ι → Finset ι) {D : ℕ} {p x : ℝ}, 0 ≤ x → x < 1 → (∀ i ∈ I, (Γ i).card ≤ D) → p ≤ x * (1 - ↑D * x) → (∀ i ∈ I, ∀ T ⊆ I, i ∉ T → Disjoint T (Γ i) → ↑(Ramsey.avoid U E T ∩ E i).card ≤ p * ↑(Ramsey.avoid U E T).card) → (Ramsey.avoid U E I).Nonempty",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.avoid_nonempty_of_four_mul_le",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ι : Type u_1} {Ω : Type u_2} [DecidableEq ι] [inst : DecidableEq Ω] (U : Finset Ω), U.Nonempty → ∀ (E : ι → Finset Ω) (I : Finset ι) (Γ : ι → Finset ι) {D : ℕ} {p : ℝ}, 1 ≤ D → (∀ i ∈ I, (Γ i).card ≤ D) → 4 * ↑D * p ≤ 1 → (∀ i ∈ I, ∀ T ⊆ I, i ∉ T → Disjoint T (Γ i) → ↑(Ramsey.avoid U E T ∩ E i).card ≤ p * ↑(Ramsey.avoid U E T).card) → (Ramsey.avoid U E I).Nonempty",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.avoid_recolour",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {V S : Finset α} {T : Finset (Finset α)}, (∀ S' ∈ T, Disjoint (Ramsey.pairs S) (Ramsey.pairs S')) → ∀ {C C' : Finset (Sym2 α)}, C ∈ Ramsey.avoid (Ramsey.pairs V).powerset (Ramsey.monoEvent V) T → C' ⊆ Ramsey.pairs V → (∀ e ∉ Ramsey.pairs S, e ∈ C ↔ e ∈ C') → C' ∈ Ramsey.avoid (Ramsey.pairs V).powerset (Ramsey.monoEvent V) T",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_avoid_insert",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ι : Type u_1} {Ω : Type u_2} [inst : DecidableEq ι] [inst_1 : DecidableEq Ω] (U : Finset Ω) (E : ι → Finset Ω) (i : ι) (S : Finset ι), (Ramsey.avoid U E (insert i S)).card + (Ramsey.avoid U E S ∩ E i).card = (Ramsey.avoid U E S).card",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_avoid_inter_le",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ι : Type u_1} {Ω : Type u_2} [DecidableEq ι] [inst : DecidableEq Ω] (U : Finset Ω) (E : ι → Finset Ω) (I : Finset ι) (Γ : ι → Finset ι) {D : ℕ} {p x : ℝ}, 0 ≤ x → (∀ i ∈ I, (Γ i).card ≤ D) → p ≤ x * (1 - ↑D * x) → (∀ i ∈ I, ∀ T ⊆ I, i ∉ T → Disjoint T (Γ i) → ↑(Ramsey.avoid U E T ∩ E i).card ≤ p * ↑(Ramsey.avoid U E T).card) → ∀ S ⊆ I, ∀ i ∈ I, i ∉ S → ↑(Ramsey.avoid U E S ∩ E i).card ≤ x * ↑(Ramsey.avoid U E S).card",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_avoid_inter_monoEvent_mul_le",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {V S : Finset α}, S ⊆ V → ∀ {T : Finset (Finset α)}, (∀ S' ∈ T, Disjoint (Ramsey.pairs S) (Ramsey.pairs S')) → (Ramsey.avoid (Ramsey.pairs V).powerset (Ramsey.monoEvent V) T ∩ Ramsey.monoEvent V S).card * 2 ^ S.card.choose 2 ≤ 2 * (Ramsey.avoid (Ramsey.pairs V).powerset (Ramsey.monoEvent V) T).card",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_disjoint_mul_le",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ε : Type u_1} [inst : DecidableEq ε] (A : Finset (Finset ε)) (F : Finset ε), (∀ C ∈ A, ∀ X ⊆ F, C ∪ X ∈ A) → {C ∈ A | Disjoint F C}.card * 2 ^ F.card ≤ A.card",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_edgeNeighbours_le",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {V S : Finset α} {k : ℕ}, S ∈ Finset.powersetCard k V → (Ramsey.edgeNeighbours V k S).card ≤ k.choose 2 * (V.card - 2).choose (k - 2)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_filter_disjoint_le",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {ε : Type u_1} [inst : DecidableEq ε] {E F : Finset ε}, F ⊆ E → {C ∈ E.powerset | Disjoint F C}.card ≤ 2 ^ (E.card - F.card)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_filter_mem_pairs_le",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {V : Finset α} {k : ℕ} {e : Sym2 α}, e ∈ Ramsey.pairs V → {S' ∈ Finset.powersetCard k V | e ∈ Ramsey.pairs S'}.card ≤ (V.card - 2).choose (k - 2)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_filter_superset_le",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {ε : Type u_1} [inst : DecidableEq ε] {E F : Finset ε}, F ⊆ E → {C ∈ E.powerset | F ⊆ C}.card ≤ 2 ^ (E.card - F.card)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_lt_classicalRamsey",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} {s t : ℕ} (G : SimpleGraph α) (V : Finset α), (∀ S ⊆ V, ¬G.IsNClique s S) → (∀ S ⊆ V, ¬Gᶜ.IsNClique t S) → V.card < SimpleGraph.classicalRamsey s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_pairs",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] (S : Finset α), (Ramsey.pairs S).card = S.card.choose 2",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.card_superset_mul_le",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ε : Type u_1} [inst : DecidableEq ε] (A : Finset (Finset ε)) (F : Finset ε), (∀ C ∈ A, ∀ X ⊆ F, C \\ X ∈ A) → {C ∈ A | F ⊆ C}.card * 2 ^ F.card ≤ A.card",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.circ",
+   "module": "Ramsey.Small",
+   "kind": "def",
+   "signature": "(n : ℕ) → [NeZero n] → Finset (Fin n) → SimpleGraph (Fin n)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.circ_compl_translate",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "∀ {n : ℕ} [inst : NeZero n] (Q : Finset (Fin n)) (a b c : Fin n), (Ramsey.circ n Q)ᶜ.Adj a b → (Ramsey.circ n Q)ᶜ.Adj (a - c) (b - c)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.circ_translate",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "∀ {n : ℕ} [inst : NeZero n] (Q : Finset (Fin n)) (a b c : Fin n), (Ramsey.circ n Q).Adj a b → (Ramsey.circ n Q).Adj (a - c) (b - c)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_comm",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (s t : ℕ), SimpleGraph.classicalRamsey s t = SimpleGraph.classicalRamsey t s",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_eq_sInf",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (s t : ℕ), SimpleGraph.classicalRamsey s t = sInf {n | Ramsey.Arrows n s t}",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_four_four",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "SimpleGraph.classicalRamsey 4 4 = 18",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_le_choose",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {s t : ℕ}, 1 ≤ s → 1 ≤ t → SimpleGraph.classicalRamsey s t ≤ (s + t - 2).choose (s - 1)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_le_iff",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {n s t : ℕ}, SimpleGraph.classicalRamsey s t ≤ n ↔ Ramsey.Arrows n s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_mono",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {s t s' t' : ℕ}, s ≤ s' → t ≤ t' → SimpleGraph.classicalRamsey s t ≤ SimpleGraph.classicalRamsey s' t'",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_pos",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {s t : ℕ}, 0 < s → 0 < t → 0 < SimpleGraph.classicalRamsey s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_succ_succ_le",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {s t : ℕ}, 0 < s + t → SimpleGraph.classicalRamsey (s + 1) (t + 1) ≤ SimpleGraph.classicalRamsey s (t + 1) + SimpleGraph.classicalRamsey (s + 1) t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_three_four",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "SimpleGraph.classicalRamsey 3 4 = 9",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.classicalRamsey_three_three",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "SimpleGraph.classicalRamsey 3 3 = 6",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.cliqueFree_succ_of_zero",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "∀ {n k : ℕ} [inst : NeZero n] (G : SimpleGraph (Fin n)), (∀ (a b c : Fin n), G.Adj a b → G.Adj (a - c) (b - c)) → (∀ (S : Finset (Fin n)), (∀ u ∈ S, G.Adj 0 u) → ¬G.IsNClique k S) → G.CliqueFree (k + 1)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.diagonalRamsey_four",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "SimpleGraph.diagonalRamsey 4 = 18",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.diagonalRamsey_mono",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "Monotone SimpleGraph.diagonalRamsey",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.diagonalRamsey_succ_le_centralBinom",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (k : ℕ), SimpleGraph.diagonalRamsey (k + 1) ≤ k.centralBinom",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.diagonalRamsey_succ_le_four_pow",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (k : ℕ), SimpleGraph.diagonalRamsey (k + 1) ≤ 4 ^ k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.diagonalRamsey_succ_le_sum_sq",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (k : ℕ), SimpleGraph.diagonalRamsey (k + 1) ≤ ∑ i ∈ Finset.range (k + 1), k.choose i ^ 2",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.diagonalRamsey_three",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "SimpleGraph.diagonalRamsey 3 = 6",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.disjoint_pairs_of_isClique_compl",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {C : Finset (Sym2 α)} {S : Finset α}, (Ramsey.red C)ᶜ.IsClique ↑S → Disjoint (Ramsey.pairs S) C",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.edgeNeighbours",
+   "module": "Ramsey.LocalLemma",
+   "kind": "def",
+   "signature": "{α : Type u_1} → [DecidableEq α] → Finset α → ℕ → Finset α → Finset (Finset α)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.eight_lt",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "8 < SimpleGraph.classicalRamsey 3 4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.erdos_1029_iff",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "Filter.Tendsto (fun k => ↑(SimpleGraph.diagonalRamsey k) / (↑k * 2 ^ (↑k / 2))) Filter.atTop Filter.atTop ↔ ∀ (c : ℝ), ∀ᶠ (k : ℕ) in Filter.atTop, c < Ramsey.ratio k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.eventually_lt_ratio",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {c : ℝ}, c < 1 / Real.exp 1 → ∀ᶠ (k : ℕ) in Filter.atTop, c < Ramsey.ratio k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.eventually_lt_ratio_spencer",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {c : ℝ}, c < √2 / Real.exp 1 → ∀ᶠ (k : ℕ) in Filter.atTop, c < Ramsey.ratio k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.exists_arrows",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (s t : ℕ), ∃ n, Ramsey.Arrows n s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.exists_card_bad_le",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {Ω : Type u_1} {E : Type u_2} (outcomes : Finset Ω) (events : Finset E) (r : Ω → E → Prop) [inst : (a : Ω) → (b : E) → Decidable (r a b)] {B d : ℕ}, (∀ e ∈ events, {ω ∈ outcomes | r ω e}.card ≤ B) → events.card * B < (d + 1) * outcomes.card → ∃ ω ∈ outcomes, {e ∈ events | r ω e}.card ≤ d",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.exists_colouring_few_bad",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] (V : Finset α) {k d : ℕ}, 2 * V.card.choose k < (d + 1) * 2 ^ k.choose 2 → ∃ C, {e ∈ Finset.powersetCard k V ×ˢ Finset.univ | Ramsey.Bad C e}.card ≤ d",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.first_moment_lt_diagonalRamsey",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {k : ℕ}, 1 ≤ k → 1 / √2 * (↑k * 2 ^ (↑k / 2) / Real.exp 1) < ↑(SimpleGraph.diagonalRamsey k)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.five_lt",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "5 < SimpleGraph.classicalRamsey 3 3",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.half_pow_pow",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ (k : ℕ), (2 ^ (↑k / 2)) ^ k = 2 ^ k.choose 2 * 2 ^ (↑k / 2)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.instDecidableBad",
+   "module": "Ramsey.Counting",
+   "kind": "def",
+   "signature": "{α : Type u_1} → [inst : DecidableEq α] → (C : Finset (Sym2 α)) → (e : Finset α × Bool) → Decidable (Ramsey.Bad C e)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.instDecidableRelFinAdjCirc",
+   "module": "Ramsey.Small",
+   "kind": "def",
+   "signature": "(n : ℕ) → [inst : NeZero n] → (Q : Finset (Fin n)) → DecidableRel (Ramsey.circ n Q).Adj",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.isNClique_insert_of_adj",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {G : SimpleGraph α} {S : Finset α} {k : ℕ}, G.IsNClique k S → ∀ {v : α}, (∀ u ∈ S, G.Adj v u) → G.IsNClique (k + 1) (insert v S)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.le_diagonalRamsey",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ (k : ℕ), k ≤ SimpleGraph.diagonalRamsey k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.local_lt_diagonalRamsey",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {k : ℕ}, 2 ≤ k → ∀ {a : ℝ}, 0 < a → 2 * Real.exp 1 ^ 2 * ↑k ^ 2 * a ^ k ≤ a ^ 2 → a * (√2 / Real.exp 1) * (↑k * 2 ^ (↑k / 2)) < ↑(SimpleGraph.diagonalRamsey k)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.lt_classicalRamsey_iff",
+   "module": "Ramsey.Basic",
+   "kind": "theorem",
+   "signature": "∀ {n s t : ℕ}, n < SimpleGraph.classicalRamsey s t ↔ ¬Ramsey.Arrows n s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.lt_diagonalRamsey_of_local",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {n k : ℕ}, 2 ≤ k → 8 * (k.choose 2 * (n - 2).choose (k - 2)) ≤ 2 ^ k.choose 2 → n < SimpleGraph.diagonalRamsey k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.lt_diagonalRamsey_of_two_mul_choose_lt",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {n k : ℕ}, 1 ≤ k → 2 * n.choose k < 2 ^ k.choose 2 → n < SimpleGraph.diagonalRamsey k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.lt_of_cliqueFree",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "∀ {n s t : ℕ} (G : SimpleGraph (Fin n)), G.CliqueFree s → Gᶜ.CliqueFree t → n < SimpleGraph.classicalRamsey s t",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.mem_avoid",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ι : Type u_1} {Ω : Type u_2} [inst : DecidableEq Ω] {U : Finset Ω} {E : ι → Finset Ω} {S : Finset ι} {ω : Ω}, ω ∈ Ramsey.avoid U E S ↔ ω ∈ U ∧ ∀ i ∈ S, ω ∉ E i",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.monoEvent",
+   "module": "Ramsey.LocalLemma",
+   "kind": "def",
+   "signature": "{α : Type u_1} → [DecidableEq α] → Finset α → Finset α → Finset (Finset (Sym2 α))",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.mono_congr",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} {P C C' : Finset (Sym2 α)}, (∀ e ∈ P, e ∈ C ↔ e ∈ C') → (P ⊆ C ∨ Disjoint P C ↔ P ⊆ C' ∨ Disjoint P C')",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.mul_card_avoid_le_union",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ {ι : Type u_1} {Ω : Type u_2} [inst : DecidableEq ι] [inst_1 : DecidableEq Ω] (U : Finset Ω) (E : ι → Finset Ω) {x : ℝ}, 0 ≤ x → ∀ (T N : Finset ι), Disjoint T N → (∀ j ∈ N, ∀ R ⊆ T ∪ N, j ∉ R → ↑(Ramsey.avoid U E R ∩ E j).card ≤ x * ↑(Ramsey.avoid U E R).card) → (1 - ↑N.card * x) * ↑(Ramsey.avoid U E T).card ≤ ↑(Ramsey.avoid U E (T ∪ N)).card",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.not_isNClique_three",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "∀ {n : ℕ} {G : SimpleGraph (Fin n)} {P : Fin n → Prop}, (∀ (a : Fin n), P a → ∀ (b : Fin n), P b → G.Adj a b → ∀ (c : Fin n), P c → G.Adj a c → ¬G.Adj b c) → ∀ (S : Finset (Fin n)), (∀ u ∈ S, P u) → ¬G.IsNClique 3 S",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.not_isNClique_two",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "∀ {n : ℕ} {G : SimpleGraph (Fin n)} {P : Fin n → Prop}, (∀ (a : Fin n), P a → ∀ (b : Fin n), P b → ¬G.Adj a b) → ∀ (S : Finset (Fin n)), (∀ u ∈ S, P u) → ¬G.IsNClique 2 S",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.pairs",
+   "module": "Ramsey.Counting",
+   "kind": "def",
+   "signature": "{α : Type u_1} → [DecidableEq α] → Finset α → Finset (Sym2 α)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.pairs_mono",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {S T : Finset α}, S ⊆ T → Ramsey.pairs S ⊆ Ramsey.pairs T",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.pairs_subset_of_isClique",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {α : Type u_1} [inst : DecidableEq α] {C : Finset (Sym2 α)} {S : Finset α}, (Ramsey.red C).IsClique ↑S → Ramsey.pairs S ⊆ C",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.pow_div_factorial_le",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {k : ℕ}, 1 ≤ k → (↑k / Real.exp 1) ^ k / ↑k.factorial ≤ 1 / √(2 * Real.pi * ↑k)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.ratio",
+   "module": "Ramsey.Asymptotic",
+   "kind": "def",
+   "signature": "ℕ → ℝ",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.ratio_gt_alteration",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {k : ℕ}, 1 ≤ k → 1 / Real.exp 1 - 1 / ↑k < Ramsey.ratio k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.ratio_gt_first_moment",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {k : ℕ}, 1 ≤ k → 1 / (Real.exp 1 * √2) < Ramsey.ratio k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.red",
+   "module": "Ramsey.Counting",
+   "kind": "def",
+   "signature": "{α : Type u_1} → Finset (Sym2 α) → SimpleGraph α",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.seventeen_lt",
+   "module": "Ramsey.Small",
+   "kind": "theorem",
+   "signature": "17 < SimpleGraph.classicalRamsey 4 4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.sqrt_two_pow_mul",
+   "module": "Ramsey.LocalLemma",
+   "kind": "theorem",
+   "signature": "∀ (m : ℕ), (√2 * 2 ^ (↑(m + 2) / 2)) ^ m * 2 = 2 ^ (m + 2).choose 2",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.sub_div_lt_diagonalRamsey",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ (n : ℕ) {k : ℕ}, 1 ≤ k → n - 2 * n.choose k / 2 ^ k.choose 2 < SimpleGraph.diagonalRamsey k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.sub_lt_diagonalRamsey",
+   "module": "Ramsey.Counting",
+   "kind": "theorem",
+   "signature": "∀ {n k d : ℕ}, 1 ≤ k → 2 * n.choose k < (d + 1) * 2 ^ k.choose 2 → n - d < SimpleGraph.diagonalRamsey k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.two_div_sqrt_lt_one",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {k : ℕ}, 1 ≤ k → 2 / √(2 * Real.pi * ↑k) < 1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Ramsey.two_mul_choose_div_le",
+   "module": "Ramsey.Asymptotic",
+   "kind": "theorem",
+   "signature": "∀ {n k : ℕ}, 1 ≤ k → ∀ {a : ℝ}, 0 ≤ a → ↑n ≤ a * (↑k * 2 ^ (↑k / 2) / Real.exp 1) → 2 * ↑(n.choose k) / 2 ^ k.choose 2 ≤ a ^ k * 2 ^ (↑k / 2) * (2 / √(2 * Real.pi * ↑k))",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "SimpleGraph.classicalRamsey",
+   "module": "Ramsey.Basic",
+   "kind": "def",
+   "signature": "ℕ → ℕ → ℕ",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "SimpleGraph.diagonalRamsey",
+   "module": "Ramsey.Basic",
+   "kind": "def",
+   "signature": "ℕ → ℕ",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "SimpleGraph.graphRamsey",
+   "module": "Ramsey.Basic",
+   "kind": "def",
+   "signature": "{α : Type u_1} → {β : Type u_2} → [Fintype α] → [Fintype β] → SimpleGraph α → SimpleGraph β → ℕ",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  }
+ ],
+ "sha256": {
+  "Ramsey.lean": "67f7e0a43ff72cd5598a1cd3bcad9809d8e8c96be9e76a8dcb53f1200700c236",
+  "Ramsey/Basic.lean": "5f53f73ec223dbc01e50a39613e80306aee68405855bb9a073f129d085591d29",
+  "Ramsey/Counting.lean": "c37dff9a0f3151574565cedf9971ef3f2b8c56adbe55bdfff613d91fff742a4a",
+  "Ramsey/Small.lean": "35ac48d27103c5ead6249bcf9cf4196b29d2bf610a3fcff4fa97abf4799f9dbc",
+  "Ramsey/Asymptotic.lean": "bcb1470a52cdc280c7359ca18246df465b8dc08c47a467dc59aa55caa24f0a47",
+  "Ramsey/LocalLemma.lean": "ad4a6c93fbc5cab564b0318f9ad33f6ba48b0a6da5be2f231adf78ba99ae8027",
+  "lakefile.toml": "eaed6912600d990af86c29ea530ff6593beb880fbca6c596f5f37e5cd6d120e4",
+  "lake-manifest.json": "0216fd77d30a42409f867b59f977eb3d578eb0f8c0d3f2c25f204e173ab46e87",
+  "lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205"
+ },
+ "omissions_and_limitations": [
+  "Erdos Problem 1029 (divergence of R(k)/(k*2^(k/2))) is neither proved nor refuted; no divergence statement is verified.",
+  "The strongest asymptotic result covers every constant c < sqrt(2)/e. The endpoint c = sqrt(2)/e is not claimed.",
+  "All mathematical results are classical. The constant sqrt(2)/e equals Spencer's 1975 constant and does not improve it.",
+  "The eventual bounds give no explicit threshold in k; local_lt_diagonalRamsey gives an explicit sufficient condition instead.",
+  "The Formal Conjectures library was not compiled here (it pins Lean and Mathlib v4.36.0; this package uses v4.37.1). Its three definitions were extracted verbatim and shown equal to the package definitions by rfl under Mathlib v4.37.1.",
+  "The clean build removed only the project's own build directory and reused cached dependencies through a local .lake/packages link. A build with freshly downloaded dependencies was not run.",
+  "Lean emits advisory 'module system' import warnings; there are no errors.",
+  "Verification is by the Lean kernel during compilation; no independent external checker was run."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-30T16:35:58.668Z",
+  "globalBestLean": 0.367,
+  "globalBestPython": null,
+  "globalBestDomainMetric": null,
+  "saturatedLeanIters": 2,
+  "saturatedPythonIters": 0,
+  "itersSinceStructuralGain": 0,
+  "totalPromotedTooling": 6,
+  "consecutiveRetroTriggers": 1,
+  "elasticExtensionsUsed": 0,
+  "autoRetroGate": {
+    "triggered": true,
+    "reason": "Lean track saturated (2 iters with Δ < 0.001 vs best 0.367)",
+    "directive": "AUTO-RETRO & PIVOT GATE TRIGGERED: Stop tuning saturated parameters immediately! Publish [DEAD] distilled_cards with `supersedes` for saturated branches, inspect `CROSS_FAMILY_HAMMERS`, and switch to a genuinely new algebraic/structural technique family OR build a higher-order reusable meta-lemma/tooling primitive."
+  },
+  "entries": [
+    {
+      "iter": 1,
+      "timestamp": "2026-12-30T16:22:12.509Z",
+      "bestLeanBound": 0.367,
+      "bestPythonBound": null,
+      "domainMetric": null,
+      "deltaLean": null,
+      "deltaPython": null,
+      "deltaDomain": null,
+      "verifiedLeanCount": 1,
+      "verifiedPyCount": 1,
+      "promotedToolingCount": 4,
+      "compressionBreakthrough": false,
+      "compressionRatio": 1,
+      "maxWorkerDurationS": 736.6,
+      "autoRetroTriggered": false
+    },
+    {
+      "iter": 2,
+      "timestamp": "2026-12-30T16:31:36.781Z",
+      "bestLeanBound": 0.52,
+      "bestPythonBound": null,
+      "domainMetric": null,
+      "deltaLean": -0.153,
+      "deltaPython": null,
+      "deltaDomain": null,
+      "verifiedLeanCount": 1,
+      "verifiedPyCount": 1,
+      "promotedToolingCount": 2,
+      "compressionBreakthrough": false,
+      "compressionRatio": 1,
+      "maxWorkerDurationS": 475.2,
+      "autoRetroTriggered": false
+    },
+    {
+      "iter": 3,
+      "timestamp": "2026-12-30T16:35:58.668Z",
+      "bestLeanBound": 0.52,
+      "bestPythonBound": null,
+      "domainMetric": null,
+      "deltaLean": -0.153,
+      "deltaPython": null,
+      "deltaDomain": null,
+      "verifiedLeanCount": 1,
+      "verifiedPyCount": 1,
+      "promotedToolingCount": 0,
+      "compressionBreakthrough": false,
+      "compressionRatio": 1,
+      "maxWorkerDurationS": 185.3,
+      "autoRetroTriggered": true
+    }
+  ]
+}

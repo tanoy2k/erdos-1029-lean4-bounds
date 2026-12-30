@@ -1,0 +1,292 @@
+{
+  "timestamp": "2026-12-30T16:40:44.786Z",
+  "engineVersion": "lean-verifier-v2",
+  "provider": "hybrid(openai-codex+claude-code+claude-code)",
+  "modelsUsed": [
+    "gpt-6.3-astra",
+    "claude-opus-5-6",
+    "claude-fable-5-2"
+  ],
+  "missionId": "erdos-rsi-1029-v28-p30-1798646882956",
+  "problem": 1029,
+  "resumedFromCheckpoint": false,
+  "verdict": "PARTIAL",
+  "terminationReason": "honest_wall: PARTIAL ONLY. The strongest reported Lean result proves eventual lower bounds for every c < sqrt(2)/e, including 13/25, alongside classical finite counting, deletion, local-dependency, monotonicity and small-Ramsey results. This matches a classical asymptotic constant and does not establish that R(k,k)/(k*2^(k/2)) tends to infinity. The worker reports a completed frozen-package audit, but the coordinator has not independently rerun that audit. No full proof, counterexample or improved published bound is available. Preserve the existing release and terminate without triggering the full-settlement referee.",
+  "totalDurationMs": 1961831,
+  "totalTurns": 54,
+  "totalToolCalls": 43,
+  "totalUsage": {
+    "inputTokens": 2488406,
+    "uncachedInputTokens": 25855,
+    "cachedInputTokens": 2270664,
+    "cacheCreationTokens": 191887,
+    "outputTokens": 103353,
+    "reasoningTokens": 14679,
+    "totalTokens": 2591759
+  },
+  "overallCacheHitRatio": 0.9125,
+  "eva": {
+    "knowledgeStats": {
+      "appends": 47,
+      "confirmed": 41,
+      "disputed": 6,
+      "retired": 0,
+      "decisions": 7
+    },
+    "focusSwitches": 4,
+    "suspensions": 0,
+    "resumes": 0,
+    "checkpointBytes": 29287,
+    "resilience": {
+      "apiRetries": 0,
+      "rateLimitPauses": 0,
+      "networkRetries": 0,
+      "totalBackoffMs": 0,
+      "iterationSuspensions": 0,
+      "autoResumedOutages": 0,
+      "commonsCardsPublished": 19,
+      "lastError": null
+    }
+  },
+  "stages": [
+    {
+      "tag": "iter1/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 54452,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 4673,
+        "uncachedInputTokens": 4673,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 2546,
+        "reasoningTokens": 0,
+        "totalTokens": 7219
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter1/advisor-thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 54732,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 2129,
+        "uncachedInputTokens": 2129,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 2627,
+        "reasoningTokens": 0,
+        "totalTokens": 4756
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter1/thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "resumedSession": false,
+      "turns": 20,
+      "durationMs": 736630,
+      "toolCallsTotal": 19,
+      "toolCallsByName": {
+        "agent_native_and_mcp_turns": 19
+      },
+      "usage": {
+        "inputTokens": 697468,
+        "uncachedInputTokens": 24,
+        "cachedInputTokens": 616156,
+        "cacheCreationTokens": 81288,
+        "outputTokens": 41331,
+        "reasoningTokens": 6769,
+        "totalTokens": 738799
+      },
+      "cacheHitRatio": 0.8834
+    },
+    {
+      "tag": "iter2/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 40069,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 4760,
+        "uncachedInputTokens": 4760,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1899,
+        "reasoningTokens": 0,
+        "totalTokens": 6659
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter2/advisor-thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 48695,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 2059,
+        "uncachedInputTokens": 2059,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 2293,
+        "reasoningTokens": 0,
+        "totalTokens": 4352
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter2/thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "resumedSession": true,
+      "turns": 9,
+      "durationMs": 475233,
+      "toolCallsTotal": 8,
+      "toolCallsByName": {
+        "agent_native_and_mcp_turns": 8
+      },
+      "usage": {
+        "inputTokens": 825961,
+        "uncachedInputTokens": 16,
+        "cachedInputTokens": 788560,
+        "cacheCreationTokens": 37385,
+        "outputTokens": 25313,
+        "reasoningTokens": 4698,
+        "totalTokens": 851274
+      },
+      "cacheHitRatio": 0.9547
+    },
+    {
+      "tag": "iter3/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 36411,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 4806,
+        "uncachedInputTokens": 4806,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1717,
+        "reasoningTokens": 0,
+        "totalTokens": 6523
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter3/advisor-thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 40076,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 1942,
+        "uncachedInputTokens": 1942,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1863,
+        "reasoningTokens": 0,
+        "totalTokens": 3805
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "iter3/thread_A_partial_lean4",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "claude-opus-5-6",
+      "effort": "high",
+      "resumedSession": true,
+      "turns": 5,
+      "durationMs": 185285,
+      "toolCallsTotal": 4,
+      "toolCallsByName": {
+        "agent_native_and_mcp_turns": 4
+      },
+      "usage": {
+        "inputTokens": 711846,
+        "uncachedInputTokens": 12,
+        "cachedInputTokens": 685932,
+        "cacheCreationTokens": 25902,
+        "outputTokens": 12675,
+        "reasoningTokens": 2090,
+        "totalTokens": 724521
+      },
+      "cacheHitRatio": 0.9636
+    },
+    {
+      "tag": "iter4/coordinator",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "resumedSession": false,
+      "turns": 1,
+      "durationMs": 35750,
+      "toolCallsTotal": 0,
+      "toolCallsByName": {},
+      "usage": {
+        "inputTokens": 5422,
+        "uncachedInputTokens": 5422,
+        "cachedInputTokens": 0,
+        "cacheCreationTokens": 0,
+        "outputTokens": 1692,
+        "reasoningTokens": 0,
+        "totalTokens": 7114
+      },
+      "cacheHitRatio": 0
+    },
+    {
+      "tag": "final/hostile-referee",
+      "provider": "hybrid(openai-codex+claude-code+claude-code)",
+      "model": "claude-fable-5-2",
+      "effort": "high",
+      "resumedSession": false,
+      "turns": 13,
+      "durationMs": 240788,
+      "toolCallsTotal": 12,
+      "toolCallsByName": {
+        "agent_native_and_mcp_turns": 12
+      },
+      "usage": {
+        "inputTokens": 227340,
+        "uncachedInputTokens": 12,
+        "cachedInputTokens": 180016,
+        "cacheCreationTokens": 47312,
+        "outputTokens": 9397,
+        "reasoningTokens": 1122,
+        "totalTokens": 236737
+      },
+      "cacheHitRatio": 0.7918
+    }
+  ]
+}
